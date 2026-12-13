@@ -6,6 +6,7 @@ A Comparative Analysis of Machine Learning Regression Models
 
 **Author:** Simon Kull  
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/SimonKull/AI-Productivity-Analysis/blob/main/Simon_Kull_DSC201_Final_Project_AI_Productivity.ipynb)
 ---
 
 ## 1. Project Background
